@@ -1,3 +1,4 @@
+<p align="right"><img src="https://komarev.com/ghpvc/?username=AriVenatus&label=profile%20views&color=4cd4a4&style=flat-square" alt="Profile views"></p>
 <p>
 <img align="top" src="assets/hero.svg" width="100%" alt="ari@github:~$ ./profile. Ari_Venatus_: IT specialist for system integration (apprentice), IT security studies (distance learning). AI enthusiast and self-taught AI developer. Southern Germany. Self-hosts everything, documents everything. Homelab: Docker, Caddy, Tailscale, LVM, Home Assistant, Bash. Community: ran a 200+ player FiveM project and a 15k member Discord. Next up: Timeless Services."><br>
 <img align="top" src="assets/projects.svg" width="100%" alt="$ ls ~/projects"><br>
@@ -7,6 +8,7 @@
 <img align="top" src="assets/wip.svg" width="100%" alt="$ ls ~/projects/.wip: homelab-duo-setup (docs for a two-server homelab), dash-mgr (Docker container manager in Bash), both public when done."><br>
 <img align="top" src="assets/skills.svg" width="100%" alt="$ tree ~/skills: infra (Linux, Windows Server, Hyper-V, Proxmox, Docker, Caddy, Tailscale, AdGuard, Cloudflare Tunnel, LVM, mdadm, rclone, Authentik, Vaultwarden, Uptime Kuma, Beszel, Diun, AMP, FiveM), security (zero-trust access, secrets management, firewalling, HTTP security headers, code audits, prompt-injection testing), dev (Bash, PowerShell, Python, Next.js, Svelte 5, TypeScript, Node.js, Tailwind, Lua, local LLMs, Claude Code plugins), docs (runbooks, troubleshooting guides), web3 (on-chain analysis, Blockscout, Dune, Solana RPC)."><br>
 <img align="top" src="assets/repos.svg" width="100%" alt="$ ls -lt ~/repos: my most recently pushed public repositories, updated daily by a GitHub Action."><br>
+<img align="top" src="assets/stats.svg" width="100%" alt="$ gh stats: followers, public repos, total stars, contributions this year and top languages, updated daily by a GitHub Action."><br>
 <a href="mailto:arivenatus@gmail.com"><img align="top" src="assets/cards/mail.svg" width="100%" alt="Mail: arivenatus@gmail.com"></a><br>
 <a href="https://discord.gg/dSx7Sfu6Pz"><img align="top" src="assets/cards/discord-services.svg" width="100%" alt="Discord: Timeless Services"></a><br>
 <a href="https://discord.gg/timelesscity"><img align="top" src="assets/cards/discord-city.svg" width="100%" alt="Discord: Timeless City"></a><br>
