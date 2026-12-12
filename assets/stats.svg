@@ -2,18 +2,18 @@
 <title id="t">$ gh stats</title>
 <desc id="d">ari@github:~$ gh stats
 followers      1
-public repos   10
+public repos   11
 total stars    4
-contributions  72 in 2026
-languages      python 62% | typescript 36%
+contributions  128 in 2026
+languages      typescript 53% | python 35% | javascript 10%
 # updated daily by a GitHub Action</desc>
 <style>text { font-family: 'Fira Mono', 'Fira Code', 'FiraCode Nerd Font', 'DejaVu Sans Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre; }</style>
 <rect width="840" height="184" fill="#070a06"/>
 <text x="12" y="32" xml:space="preserve" textLength="184.8" lengthAdjust="spacingAndGlyphs"><tspan fill="#4cd4a4" font-weight="700">ari</tspan><tspan fill="#a3f26a">@github</tspan><tspan fill="#8a938a">:~$ </tspan><tspan fill="#e3ecdc">gh stats</tspan></text>
 <text x="32" y="54" xml:space="preserve" textLength="134.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#4cd4a4">followers      </tspan><tspan fill="#e3ecdc">1</tspan></text>
-<text x="32" y="76" xml:space="preserve" textLength="142.8" lengthAdjust="spacingAndGlyphs"><tspan fill="#4cd4a4">public repos   </tspan><tspan fill="#e3ecdc">10</tspan></text>
+<text x="32" y="76" xml:space="preserve" textLength="142.8" lengthAdjust="spacingAndGlyphs"><tspan fill="#4cd4a4">public repos   </tspan><tspan fill="#e3ecdc">11</tspan></text>
 <text x="32" y="98" xml:space="preserve" textLength="134.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#4cd4a4">total stars    </tspan><tspan fill="#e3ecdc">4</tspan></text>
-<text x="32" y="120" xml:space="preserve" textLength="210.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#4cd4a4">contributions  </tspan><tspan fill="#e3ecdc">72 in 2026</tspan></text>
-<text x="32" y="142" xml:space="preserve" textLength="352.8" lengthAdjust="spacingAndGlyphs"><tspan fill="#4cd4a4">languages      </tspan><tspan fill="#e3ecdc">python 62%</tspan><tspan fill="#8a938a"> | </tspan><tspan fill="#e3ecdc">typescript 36%</tspan></text>
+<text x="32" y="120" xml:space="preserve" textLength="218.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#4cd4a4">contributions  </tspan><tspan fill="#e3ecdc">128 in 2026</tspan></text>
+<text x="32" y="142" xml:space="preserve" textLength="495.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#4cd4a4">languages      </tspan><tspan fill="#e3ecdc">typescript 53%</tspan><tspan fill="#8a938a"> | </tspan><tspan fill="#e3ecdc">python 35%</tspan><tspan fill="#8a938a"> | </tspan><tspan fill="#e3ecdc">javascript 10%</tspan></text>
 <text x="32" y="164" xml:space="preserve" textLength="285.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#8a938a"># updated daily by a GitHub Action</tspan></text>
 </svg>
